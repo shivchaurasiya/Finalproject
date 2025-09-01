@@ -1,0 +1,66 @@
+   /* nav css */
+   .weblogo{
+    width:65px;
+   }
+   .navbar {
+    background: #00000082 !important;
+}
+.navbar-nav li{
+    padding: 0 10px;
+}
+.navbar-nav li a{
+    color:white;
+}
+.img12 {
+            width: 80%;
+        }
+
+        .a {
+            text-align: center;
+            padding-top: 20px;
+            text-transform: uppercase;
+            font-family: 'prague';
+            letter-spacing: 3px;
+
+        }
+
+        .c {
+            background: url(https://pn-paul.netlify.app/image/img%20background.jpg);
+            width: 100%;
+            height: 400px;
+            padding-top: 120px;
+            margin-top: 20px;
+        }
+
+        .d {
+            line-height: 35px;
+            letter-spacing: 1px;
+            word-spacing: 1px;
+            padding-right: 5px;
+
+        }
+        .e{
+            line-height: 40px;
+            letter-spacing: 1px;
+            word-spacing: 1px;
+            padding-right: 5px;
+            margin-top: 10px;
+            text-align: center;
+        }
+        .contact-para {
+  color: white;
+}
+.moblogo{
+    display:none;
+}
+@media(max-width:768px){
+    .navbar{
+        background:#f5e50382 !important;
+    }
+}
+.weblogo{
+    display:none;
+}
+.moblogo{
+    display:block;
+}
